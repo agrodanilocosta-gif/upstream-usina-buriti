@@ -1,0 +1,18 @@
+{
+  "name": "Upstream — Usina Buriti",
+  "short_name": "Upstream",
+  "description": "Gestão de Fila de Descarga e Logística — Usina Buriti • Pedra Agroindustrial S/A",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#072f1c",
+  "theme_color": "#072f1c",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/assets/usina-buriti-logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}

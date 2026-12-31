@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+}
+
+:root {
+  --background: #f3f8f5;
+  --foreground: #0f2419;
+  --card: #ffffff;
+  --card-foreground: #0f2419;
+  --primary: #00873e;
+  --primary-foreground: #ffffff;
+  --secondary: #e6f5ec;
+  --secondary-foreground: #064e3b;
+  --muted: #f7fbf8;
+  --muted-foreground: #526b5e;
+  --accent: #e6f5ec;
+  --accent-foreground: #006b31;
+  --destructive: #dc2626;
+  --border: #d8e7de;
+  --input: #cbd5e1;
+  --ring: #00873e;
+  --radius: 0.75rem;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+}
+
+@keyframes vibrateShake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-4px); }
+  40% { transform: translateX(4px); }
+  60% { transform: translateX(-3px); }
+  80% { transform: translateX(3px); }
+}
+
+.animate-vibrate {
+  animation: vibrateShake 0.45s ease-in-out 2;
+}
